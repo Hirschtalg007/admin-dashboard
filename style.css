@@ -30,6 +30,13 @@
     font-display: swap;
 }
 
+html,
+body{
+    font-family: "inter", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
 .iconSideHead{
     width: 40px; 
     height: 40px;
@@ -64,6 +71,11 @@ ul{
 .sidebar{
     color: white;
     background-color: lightskyblue;
+}
+
+.sideHead{
+    font-weight: 700;
+    font-size: 1.5rem;
 }
 
 .sidebar img{
