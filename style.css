@@ -217,6 +217,7 @@ h2{
     grid-row: 2 / 3;
     grid-template: repeat(1, auto) / 3fr 1fr;
     padding: 20px;
+    box-shadow: inset 0px 8px 12px -5px black;
 }
 
 .main .projects{
@@ -245,7 +246,9 @@ h2{
 
 .card{
     display: grid;
-    box-shadow: inset 15px 0 0 -5px orange;
+    box-shadow:
+        inset 15px 0 0 -5px orange,
+        8px 8px 12px -5px black;
     padding: 25px;
 }
 
@@ -254,17 +257,18 @@ h2{
     margin-top: 3px;
 }
 
-.users{
-    padding: 15px;
-    margin-top: 5px;
-}
-
 .cardIMG{
     display: grid;
     grid-template: auto / repeat(3, auto);
     gap: 30px;
     justify-self: end;
     align-self: end;
+}
+
+.users{
+    padding: 15px;
+    margin-top: 5px;
+    box-shadow: 8px 8px 12px -5px black;
 }
 
 .users ul{
@@ -293,4 +297,21 @@ h2{
     grid-row: 2/3;
     margin: 0;
     color: gray;
+}
+
+.infos{
+    box-shadow: 8px 8px 12px -5px black;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    padding: 30px;
+}
+.infos p{
+    color: gray;
+    margin: 0;
+    margin-top: 2px;
+    font-size: 13px;
+}
+
+.infos h3{
+    margin: 0;
 }
