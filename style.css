@@ -267,7 +267,7 @@ h2{
 
 .users{
     padding: 15px;
-    margin-top: 5px;
+    margin-top: 10px;
     box-shadow: 8px 8px 12px -5px black;
 }
 
@@ -303,13 +303,22 @@ h2{
     box-shadow: 8px 8px 12px -5px black;
     margin-top: 10px;
     margin-bottom: 40px;
-    padding: 30px;
+    padding: 15px 30px;
 }
+
 .infos p{
     color: gray;
     margin: 0;
     margin-top: 2px;
     font-size: 13px;
+}
+
+.infos li{
+    padding: 15px 0px 15px 0px;
+}
+
+.infos ul > :nth-child(-n + 2){
+    border-bottom: 2px solid lightgray;
 }
 
 .infos h3{
