@@ -39,7 +39,8 @@ body{
 
 body{
     display: grid;
-    grid-template: repeat(2, auto) / auto 1fr;
+    min-height: 100vh;
+    grid-template: auto 1fr / auto 1fr
 }
 
 .iconSideHead{
@@ -223,11 +224,14 @@ h2{
 .main .projects{
     grid-column: 1 / 2;
     grid-row: 1 / 2;
+    display: grid;
+    grid-template-rows: auto 1fr;
 }
 
-.main .rigthSide{
+.main .rightSide{
     grid-row: 1 / 2;
     grid-column: 2 / 3;
+    padding-bottom: 20px;
 }
 
 .cards{
